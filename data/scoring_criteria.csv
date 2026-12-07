@@ -1,0 +1,6 @@
+criterion,weight,evaluation_guidance
+Budget availability,0.3,5 = budget confirmed and appropriate; 3 = budget indicated but uncertain or tight; 1 = no budget or clearly inadequate.
+Business requirement,0.25,5 = clear problem that matches the service; 3 = plausible but incomplete use case; 1 = vague or outside service scope.
+Purchase timeline,0.2,5 = within 30 days; 4 = 1-3 months; 3 = 3-6 months; 1 = no timeline or merely researching.
+Decision-making authority,0.15,5 = owner/executive/confirmed decision maker; 3 = influential evaluator or department lead; 1 = no buying influence stated.
+Requirement clarity,0.1,"5 = specific scope, context and desired outcome; 3 = partially described; 1 = insufficient information."

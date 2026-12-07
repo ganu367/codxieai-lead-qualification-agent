@@ -1,0 +1,5 @@
+category,description
+Hot Lead,"Strong fit, clear requirement, viable budget, near-term timeline and meaningful buying authority."
+Warm Lead,"Potential fit, but one or more important qualification details are missing or the timeline is longer."
+Cold Lead,"Weak buying intent, low urgency, limited budget, or early-stage research."
+Not Relevant,The request is outside the service offering or has no plausible business fit.
